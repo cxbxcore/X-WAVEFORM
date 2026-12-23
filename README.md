@@ -6,7 +6,7 @@
 
 [English](README.en.md)
 
-Analizador de waveform en tiempo real, disponible como plugin VST3 y en versión standalone solo para visualización. Está inspirado en [Oszillos Mega Scope](https://cdn.schulz.audio/products/oszillos-mega-scope/) de Schulz Audio (Ben Schulz).
+Analizador de waveform en tiempo real, **gratuito y seguirá siendo gratuito**. Está disponible como plugin **VST2 y VST3, en 32 y 64 bits**, compatible con FL Studio, Ableton y los demás DAWs que quieras usar, y también en versión standalone solo para visualización. Está inspirado en [Oszillos Mega Scope](https://cdn.schulz.audio/products/oszillos-mega-scope/) de Schulz Audio (Ben Schulz).
 
 ## Características
 
@@ -17,9 +17,16 @@ Analizador de waveform en tiempo real, disponible como plugin VST3 y en versión
 - **Ganancia de entrada ajustable.**
 - **Botón Freeze** para congelar el waveform donde el usuario quiera.
 
+## Compatibilidad
+
+- **Formatos:** plugin VST2 y VST3.
+- **Arquitecturas:** 32 y 64 bits.
+- **DAWs:** FL Studio, Ableton y cualquier otro DAW que quieras usar que admita plugins VST2/VST3.
+- **Standalone:** versión independiente solo para visualización, sin necesidad de un DAW.
+
 ## Descarga
 
-Descarga la release **[v1.2.0](https://github.com/cxbxcore/X-WAVEFORM/releases/tag/v1.2.0)**, que incluye el instalador para Windows y el archivo `.vst3`.
+Descarga la release **[v1.2.0](https://github.com/cxbxcore/X-WAVEFORM/releases/tag/v1.2.0)**, que incluye el instalador para Windows.
 
 ## Autor
 
@@ -33,7 +40,16 @@ Descarga la release **[v1.2.0](https://github.com/cxbxcore/X-WAVEFORM/releases/t
 - X: https://twitter.com/Iamcxb
 - YouTube: https://youtube.com/channel/UCDb-eTr3iWKXv0ukQEW-Azg
 - Discord: https://discord.gg/AdPUXS4cKF
-- Apoyo vía PayPal: https://paypal.me/saul.dxsgn
+
+## Código abierto
+
+Este proyecto es de código abierto. Quien quiera puede descargar el código, copiarlo y hacer su propia versión o crear algo nuevo a partir de él, libremente. Solo te pido que lo comentes y lo compartas para que pueda verlo. Y si queda mejor que el mío, ¡mucho mejor! Así mejora la comunidad de productores.
+
+## Apoyo
+
+X WAVEFORM es gratuito y seguirá siendo gratuito. Si te sirve y quieres apoyar el proyecto, puedes hacer una donación voluntaria vía PayPal: https://paypal.me/saul.dxsgn
+
+No es obligatorio para usar el plugin: es solo una forma de dar las gracias si quieres.
 
 ## Nota honesta
 

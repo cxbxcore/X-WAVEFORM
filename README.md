@@ -1,54 +1,44 @@
-# X WAVEFORM - Recreation
+<p align="center">
+  <img src="assets/x-waveform-logo.png" alt="X WAVEFORM" width="640">
+</p>
 
-Open-license recreation of the Oszillos Mega Scope plugin by Ben Schulz Audio, renamed to X WAVEFORM.
+# X WAVEFORM
 
-## Features (user-selected)
-- Black predominant UI, resizable window with persistent size
-- Exact original color scheme (see docs/FEATURES.md)
-- VST3 and standalone formats (VST2/AAX require additional SDKs)
-- Preset system (.preset files)
-- No license or login required (open)
+[English](README.en.md)
 
-## Build Requirements
-1. **Visual Studio 2022+** (or MSVC Build Tools) with C++ workload
-2. **JUCE 7.x/8.x** - at C:\Users\MyFamilia\Documents\repositoriosclonaooosx\JUCE
-3. **VST3 SDK** - at C:\Users\MyFamilia\vst3sdk
-4. **CMake 3.22+**
+Analizador de waveform en tiempo real, disponible como plugin VST3 y en versión standalone solo para visualización. Está inspirado en [Oszillos Mega Scope](https://cdn.schulz.audio/products/oszillos-mega-scope/) de Schulz Audio (Ben Schulz).
 
-## Build Steps
-```bash
-# 1. Clone JUCE
-git clone https://github.com/juce-framework/JUCE.git
+## Características
 
-# 2. Configure
-cmake -B build -S . -DJUCE_DIR=/path/to/JUCE
+- **Zoom** para acercar y alejar el waveform.
+- **Análisis en tiempo real, sin caché.**
+- **Muy ligero:** usa unos 10 MB de RAM.
+- **Colores configurables.**
+- **Ganancia de entrada ajustable.**
+- **Botón Freeze** para congelar el waveform donde el usuario quiera.
 
-# 3. Build
-cmake --build build --config Release
+## Descarga
 
-# 4. Build installer (requires Inno Setup 6)
-# Open installer/OszillosMegaScope.iss in Inno Setup Compiler
-```
+Descarga la release **[v1.2.0](https://github.com/cxbxcore/X-WAVEFORM/releases/tag/v1.2.0)**, que incluye el instalador para Windows y el archivo `.vst3`.
 
-## Project Structure
-```
-src/           - C++ source (JUCE plugin)
-installer/     - Inno Setup installer script
-docs/          - Feature analysis and documentation
-build/         - Build output (generated)
-```
+## Autor
 
-## Color Scheme (exact from original)
-| Name | Hex |
-|------|-----|
-| backgroundColour | #000000 |
-| barLineColour | #818181 |
-| beatLineColour | #888888 |
-| subLineColour | #929292 |
-| cursorColour | #00FF00 |
-| decibelBaseLineColour | #8B9EA7 |
-| decibelLineColour | #C8D7DF |
-| zeroDecibelsLineColour | #B144C8 |
+**CXB & Dark Lord Releases**
 
-## License
-MIT (open, no restrictions)
+- Instagram: https://instagram.com/cxb.core
+- SoundCloud: https://soundcloud.com/cxbxcore
+- Spotify: https://open.spotify.com/artist/5gcwcJitEUrfcz32kiSyIp
+- Linktree: https://linktr.ee/cxbxcore
+- TikTok: https://tiktok.com/@cxbxcore
+- X: https://twitter.com/Iamcxb
+- YouTube: https://youtube.com/channel/UCDb-eTr3iWKXv0ukQEW-Azg
+- Discord: https://discord.gg/AdPUXS4cKF
+- Apoyo vía PayPal: https://paypal.me/saul.dxsgn
+
+## Nota honesta
+
+Soy músico, no programador. X WAVEFORM fue hecho con ayuda de IA: de un artista para artistas, y con código abierto.
+
+## Licencia
+
+Este proyecto está bajo la licencia [MIT](LICENSE).

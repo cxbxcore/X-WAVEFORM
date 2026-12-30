@@ -6,7 +6,20 @@
 
 [English](README.en.md)
 
+> **También de CXB:** [X-PLAYER PC](https://github.com/cxbxcore/X-Player) · [X-PLAYER Android](https://github.com/cxbxcore/X-PLAYER-Mobile). El perfil de color de X WAVEFORM viene incluido en X-PLAYER (tecla `X`).
+
 Analizador de waveform en tiempo real, **gratuito y seguirá siendo gratuito**. Está disponible como plugin **VST2 y VST3, en 32 y 64 bits**, compatible con FL Studio, Ableton y los demás DAWs que quieras usar, y también en versión standalone solo para visualización. Está inspirado en [Oszillos Mega Scope](https://cdn.schulz.audio/products/oszillos-mega-scope/) de Schulz Audio (Ben Schulz).
+
+
+## Capturas y demo
+
+![X WAVEFORM dentro de FL Studio, con lecturas Peak y RMS](assets/screenshots/x-waveform-fl-studio.png)
+
+![Demo animada de X WAVEFORM dentro de FL Studio cambiando colores](assets/screenshots/x-waveform-fl-studio.gif)
+
+![X WAVEFORM standalone, con selector Audio Src, Speed y Gain](assets/screenshots/x-waveform-standalone.png)
+
+![Demo animada de X WAVEFORM standalone con el waveform desplazándose](assets/screenshots/x-waveform-standalone.gif)
 
 ## Características
 
